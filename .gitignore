@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+pip-wheel-metadata/
+*.egg-info/
+*.egg
+*.whl
+
+# PyInstaller build artifacts
+*.manifest
+*.exe
+*.dll
+*.dylib
+*.so
+
+# Virtual environments
+venv/
+ENV/
+.env/
+.env
+.venv/
+
+# IDE/editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs and runtime files
+*.log
+*.tmp
+*.temp
+
+# Environment / secrets
+*.env
+*.ini
+*.cfg
+*.local
+secrets*
+credentials*
+.python-version
+
+# Database files
+*.db
+*.sqlite3
+*.db-journal
+
+# Runtime app data
+data/
+pagos_data.json
+
+# Misc
+*.bak
+*.swp
+*~
